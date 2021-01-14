@@ -10,3 +10,5 @@
 
 7. add IP to what you want to access.
 ***
+
+[ec2 vpc](https://www.44bits.io/ko/post/communication_between_vpcs__aws_vpc)
