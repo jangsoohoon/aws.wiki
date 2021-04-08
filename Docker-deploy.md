@@ -36,6 +36,27 @@ git clone ssh://git-codecommit.ap-northeast-2.amazonaws.com/v1/repos/hostname ..
 * commit and push code
 
 ### build the container from CodeCommit
+* modify build
+```
+change REPOSITORY-URI in buildspec.yml
+```
+* copy buildspec.yml ../hostname
+* push buildspec.yml
+```
+git add buildspec.yml
+git commit -m 'Add buildspec.yml'
+git push
+```
+* go to build project
+* create build project
+* add permission named AmazonEC2ContainerRegistryPowerUser to role
+* start build
+
+### Automate build on new commit
+* go to CodePipeline
+* Create pipeline
+
+
 
 
 
