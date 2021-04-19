@@ -4,3 +4,17 @@
 ```
 sam init
 ```
+### build
+```
+sam build
+```
+### deploy
+```
+sam deploy --
+```
+
+
+##3 debug
+```
+sam local invoke -e event.json --debug-port 5858 HelloWorld
+```
